@@ -11,3 +11,5 @@ date,ticker,dir,open_unique,why_now
 2026-11-06,GOOGL,short,True,SHORT · daily full_bear · 2H bear continuation · (mid) · SQN(100) bear · SQN(20) -1.42
 2026-12-03,WULF,short,True,SHORT · daily full_bear · 2H bear cross overbought · (overbought) · SQN(100) bear · SQN(20) +0.11
 2026-12-03,TNA,short,True,SHORT · daily full_bear · 2H bear cross overbought · (overbought) · SQN(100) bear · SQN(20) -0.23
+2026-12-03,TNA,short,True,SHORT · daily bear_developing · 2H bear cross overbought · (overbought) · SQN(100) bear · SQN(20) -0.41
+2026-12-03,BITO,short,True,SHORT · daily bear_developing · 2H bear continuation · (mid) · SQN(100) bear · SQN(20) -2.57
